@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vladimir190-cmyk.github.io/microhabits3d/sitemap.xml
