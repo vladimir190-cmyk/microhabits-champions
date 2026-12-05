@@ -27,10 +27,10 @@ MicroHabits Champions je moderná a interaktívna webová aplikácia navrhnutá 
 * **Úložisko dát:** Lokálna vyrovnávacia pamäť (`localStorage`) pre okamžité ukladanie pokroku bez nutnosti registrácie.
 * **Hosting:** GitHub Pages
 
-### 🔗 Živé demo & Odkazy
+## 🌐 Živé demo & Odkazy
 
-* **Live Demo:** [https://vladimir190-cmyk.github.io/microhabits-champions/](https://vladimir190-cmyk.github.io/microhabits-champions/)
-* **GitHub Repozitár:** [https://github.com/vladimir190-cmyk/microhabits-champions](https://github.com/vladimir190-cmyk/microhabits-champions)
+* **Živé demo (Webová aplikácia):** [MicroHabits3D AI 3000 – Champions 3D Edition](https://microhabits-champions.netlify.app/) — 3D sledovanie denných mikronávykov, 7 zdravotných pilierov, režim **AI Roast & Toast** a overiteľný certifikát priamo v prehliadači.
+* **Prezentácia a dokumentácia projektu (Google Sites):** [MicroHabits3D AI 3000 na Google Sites](https://sites.google.com/view/microhabits3d-ai-3000/domov) — prehľad projektu, ukážka režimov Toast & Roast, tipy na používanie a časté otázky (FAQ).
 
 
 <img width="346" height="413" alt="3" src="https://github.com/user-attachments/assets/46365938-88b5-453a-8205-e1b2181b6ba7" />
