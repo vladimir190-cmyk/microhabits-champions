@@ -1,0 +1,13 @@
+# MicroHabits3D AI 3000
+
+> Webová aplikácia na sledovanie denných mikronávykov v 3D prostredí s AI trénerom, ktorý reaguje podporou (Toast) alebo vtipným ugrilovaním (Roast) pri odkladaní cieľov.
+
+## Kľúčové funkcie
+- 3D vizualizácia pokroku a denných mikronávykov priamo v prehliadači.
+- Režim AI Roast & Toast pre okamžitú motiváciu alebo vtipnú spätnú väzbu.
+- Použitie na mobile aj na počítači bez inštalácie.
+
+## Odkazy
+- Webová aplikácia: https://vladimir190-cmyk.github.io/microhabits3d/
+- Prehľad projektu: https://sites.google.com/view/microhabits3d-ai-3000/domov
+- Autor: Vladimír Kolárik
